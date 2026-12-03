@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, interactive-widget=overlays-content"><script>if (navigator.virtualKeyboard) { navigator.virtualKeyboard.overlaysContent = true; navigator.virtualKeyboard.addEventListener('geometrychange', function (e) { window.bsKeyboard = e.target.boundingRect.height; }); }</script>
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, interactive-widget=overlays-content"> <style>#canvas { position: fixed; left: 0; top: 0; }</style> <script> (function () {   var lastW = 0, lastH = 0;   function fit(force) {     var c = document.getElementById("canvas");     if (!c) return;     var w = window.innerWidth, h = window.innerHeight;     if (!force && w === lastW && h < lastH) { window.bsKeyboardH = lastH - h; return; }     window.bsKeyboardH = 0;     lastW = w; lastH = h; window.bsCanvasH = h;     var d = window.devicePixelRatio || 1;     c.style.width = w + "px"; c.style.height = h + "px";     c.width = Math.round(w * d); c.height = Math.round(h * d);   }   window.addEventListener("resize", function () { fit(false); });   window.addEventListener("orientationchange", function () { setTimeout(function () { fit(true); }, 300); });   document.addEventListener("DOMContentLoaded", function () { fit(true); });   if (navigator.virtualKeyboard) {     navigator.virtualKeyboard.overlaysContent = true;     navigator.virtualKeyboard.addEventListener("geometrychange", function (e) { window.bsKeyboard = e.target.boundingRect.height; });   } })(); </script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +111,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","mainPack":"index.pck?v=353bb85","experimentalVK":true,"fileSizes":{"index.pck":7355808,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","mainPack":"index.pck?v=14f8470","experimentalVK":true,"fileSizes":{"index.pck":7356016,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
